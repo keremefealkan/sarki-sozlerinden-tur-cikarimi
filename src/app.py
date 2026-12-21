@@ -76,7 +76,7 @@ def predict(lyrics):
             + "</div>")
 
 
-FONT = ["Segoe UI", "system-ui", "sans-serif"]
+FONT = [gr.themes.Font(name) for name in ("Segoe UI", "system-ui", "sans-serif")]
 THEME = gr.themes.Base(primary_hue="teal", neutral_hue="slate", font=FONT, radius_size="lg").set(
     body_background_fill="*neutral_100", body_background_fill_dark="*neutral_950",
     button_primary_background_fill="*primary_700", button_primary_background_fill_hover="*primary_800",
@@ -105,4 +105,4 @@ with gr.Blocks(title="Şarkı Sözlerinden Tür Çıkarımı") as demo:
     clear.click(lambda: ("", EMPTY), None, [lyrics_box, result], show_progress="hidden")
 
 if __name__ == "__main__":
-    demo.launch(theme=THEME, css_paths=Path(__file__).with_name("style.css"), footer_links=[])
+    demo.launch(inbrowser=True, theme=THEME, css_paths=Path(__file__).with_name("style.css"), footer_links=[])

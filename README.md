@@ -5,6 +5,7 @@
 ## Kurulum
 
 Python 3.12 veya üstü gerekir (paketlerin alt sınırı). Python 3.14 ve Windows 11 ile denendi.
+Windows'ta komutları PowerShell'e yazın (yönetici olarak açmak gerekmez).
 
 ```
 git clone https://github.com/keremefealkan/sarki-sozlerinden-tur-cikarimi
@@ -23,7 +24,8 @@ Eğitilmiş model `models/genre_model.joblib` dosyasındadır; demo için veri s
 .venv\Scripts\python src/app.py
 ```
 
-Terminalde yazan yerel adresi tarayıcıda açın. Sözü yapıştırıp **Türü tahmin et** düğmesine basın.
+Sayfa tarayıcıda kendiliğinden açılır; açılmazsa terminalde yazan yerel adresi tarayıcıya yazın.
+Demo çalışırken terminali kapatmayın; durdurmak için `Ctrl+C` tuşlarına basın. Sözü yapıştırıp **Türü tahmin et** düğmesine basın.
 Sayfa tahmin edilen türü, beş türün olasılığını ve tahmini en çok destekleyen kelimeleri gösterir.
 İlk açılışta NLTK sözlükleri indirildiği için internet gerekir.
 
