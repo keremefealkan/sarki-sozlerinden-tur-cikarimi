@@ -1,0 +1,48 @@
+.gradio-container { width: 100% !important; max-width: 1120px !important; margin: 0 auto !important; padding: 16px 0 !important; }
+.gradio-container main { width: 100%; }
+
+.head h1 { margin: 0; font-size: 2rem; font-weight: 650; line-height: 1.2; letter-spacing: -0.015em; color: var(--body-text-color); }
+.head p { margin: 8px 0 12px; font-size: 1.05rem; color: var(--body-text-color-subdued); }
+
+.card { padding: 24px !important; border: 1px solid var(--border-color-primary); border-radius: 14px; background: var(--background-fill-primary); }
+.lyrics { padding: 0 !important; border: 0 !important; background: none !important; box-shadow: none !important; }
+.lyrics label > span { font-size: .95rem; font-weight: 600; color: var(--body-text-color); }
+.card textarea { font-size: 1rem; line-height: 1.6; }
+.caption { margin: 0; font-size: .875rem; color: var(--body-text-color-subdued); }
+
+.result h2, .result h3, .result p { color: var(--body-text-color); }
+.result .caption { color: var(--body-text-color-subdued); }
+.result .genre { margin: 2px 0 12px; font-size: 3rem; font-weight: 700; line-height: 1.1; letter-spacing: -0.02em; color: var(--genre-ink); }
+.result h3 { margin: 28px 0 10px; font-size: 1rem; font-weight: 600; }
+.result .note { margin: 0 0 8px; padding: 8px 12px; border-radius: 8px; font-size: .925rem; background: var(--background-fill-secondary); }
+.result ul { margin: 0; padding: 0; list-style: none; }
+
+.bars { display: grid; gap: 12px; margin-top: 20px !important; }
+.bars li { display: grid; grid-template-columns: 72px 1fr 48px; align-items: center; gap: 12px; margin: 0; color: var(--body-text-color); }
+.bars .top { font-weight: 650; }
+.bars .track { height: 10px; border-radius: 5px; overflow: hidden; background: var(--border-color-primary); }
+.bars .fill { display: block; height: 100%; border-radius: 5px; background: var(--neutral-400); }
+.bars .top .fill { background: var(--primary-600); }
+.bars .pct { text-align: right; font-variant-numeric: tabular-nums; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px !important; }
+.chips li { margin: 0; padding: 4px 12px; border: 1px solid var(--border-color-primary); border-radius: 8px; color: var(--body-text-color); }
+
+.empty { display: flex; flex-direction: column; justify-content: center; min-height: 380px; }
+.empty h2 { margin: 0 0 8px; font-size: 1.35rem; font-weight: 600; }
+.empty p { margin: 0; max-width: 40ch; line-height: 1.6; color: var(--body-text-color-subdued); }
+
+.gradio-container { --genre-ink: var(--primary-700); }
+.dark .gradio-container, .dark.gradio-container, .dark { --genre-ink: var(--primary-300); }
+
+@media (max-width: 640px) {
+  .gradio-container main { padding-left: 14px !important; padding-right: 14px !important; }
+  .card { padding: 18px !important; }
+  .head h1 { font-size: 1.65rem; }
+}
+
+/* Gradio'nun form zeminini ve HTML ic boslugunu kart icinde sifirla */
+.card .form { border: 0 !important; background: none !important; box-shadow: none !important; }
+.card .html-container { padding: 0 !important; }
+@media (min-width: 900px) { .empty { min-height: 560px; } }
+.card .actions { flex-grow: 0 !important; }

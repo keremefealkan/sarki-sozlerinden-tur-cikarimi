@@ -1,0 +1,9 @@
+{
+  "ozellik": "TF-IDF",
+  "model": "Logistic Regression",
+  "parametre": "C=0.5",
+  "accuracy": 0.6981686811814216,
+  "macro_f1": 0.6932311884610097,
+  "sure_sn": 80.8,
+  "yakinsadi": true
+}

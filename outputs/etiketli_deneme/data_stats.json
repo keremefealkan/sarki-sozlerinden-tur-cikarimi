@@ -1,0 +1,77 @@
+{
+  "ham": 550000,
+  "kisa": 10221,
+  "kisa_tur": {
+    "metal": 4349,
+    "pop": 2108,
+    "rock": 1894,
+    "rap": 1315,
+    "country": 555
+  },
+  "asiri_uzun": 540,
+  "asiri_uzun_tur": {
+    "rap": 426,
+    "rock": 41,
+    "pop": 34,
+    "country": 24,
+    "metal": 15
+  },
+  "ingilizce_degil": 1180,
+  "ingilizce_degil_tur": {
+    "metal": 385,
+    "country": 252,
+    "pop": 223,
+    "rock": 168,
+    "rap": 152
+  },
+  "celiskili_etiket": 15998,
+  "celiskili_etiket_tur": {
+    "metal": 7327,
+    "pop": 4270,
+    "rock": 4063,
+    "country": 289,
+    "rap": 49
+  },
+  "tekrar": 1671,
+  "tekrar_tur": {
+    "metal": 546,
+    "country": 499,
+    "pop": 439,
+    "rap": 112,
+    "rock": 75
+  },
+  "temiz": 520390,
+  "bolme": {
+    "train": {
+      "toplam": 416312,
+      "country": 86705,
+      "rap": 86357,
+      "rock": 83007,
+      "pop": 82341,
+      "metal": 77902
+    },
+    "val": {
+      "toplam": 52039,
+      "country": 10838,
+      "rap": 10795,
+      "rock": 10376,
+      "pop": 10292,
+      "metal": 9738
+    },
+    "test": {
+      "toplam": 52039,
+      "country": 10838,
+      "rap": 10794,
+      "rock": 10376,
+      "pop": 10293,
+      "metal": 9738
+    }
+  },
+  "medyan_kelime": {
+    "country": 84.0,
+    "metal": 68.0,
+    "pop": 75.0,
+    "rap": 180.0,
+    "rock": 80.0
+  }
+}

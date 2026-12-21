@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+# Veri seti depoya yuklenmez; indirme adresi README'de
+data/
+# Word gecici dosyalari
+~$*
+# Egitim gunlukleri (yerel dosya yollari icerir)
+*.log
