@@ -5,7 +5,7 @@
 ## Kurulum
 
 Python 3.12 veya üstü gerekir (paketlerin alt sınırı). Python 3.14 ve Windows 11 ile denendi.
-Windows'ta komutları PowerShell'e yazın (yönetici olarak açmak gerekmez).
+Windows'ta komutları PowerShell'e yazın; yönetici olarak açmanız gerekmez. `git clone` öncesinde `cd $HOME\Desktop` ile masaüstüne geçin, yoksa `Permission denied` hatası alınabilir.
 
 ```
 git clone https://github.com/keremefealkan/sarki-sozlerinden-tur-cikarimi
